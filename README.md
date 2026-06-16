@@ -55,5 +55,5 @@
 My work: <a href="[https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=100277303](https://raihanmd.vercel.app)" target="_blank">https://raihanmd.xyz</a>
 
 # Contact
-Contact me at: [me@raihanmd.xyz](mailto:me@raihanmd.xyz)
+Message me here: [me@raihanmd.xyz](mailto:me@raihanmd.xyz)
 
