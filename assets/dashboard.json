@@ -1,0 +1,614 @@
+{
+  "login": "raihanmd",
+  "metrics": {
+    "starredRepos": 268,
+    "starsEarned": 19,
+    "contributedTo": 30,
+    "pullRequests": 146,
+    "additions": 409306,
+    "deletions": 116664,
+    "issues": 15,
+    "reviews": 2
+  },
+  "prCodeChangesByYear": [
+    {
+      "year": 2024,
+      "additions": 61426,
+      "deletions": 36189
+    },
+    {
+      "year": 2025,
+      "additions": 16579,
+      "deletions": 37170
+    },
+    {
+      "year": 2026,
+      "additions": 331301,
+      "deletions": 43305
+    }
+  ],
+  "languages": [
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "size": 218185
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 86257
+    },
+    {
+      "name": "Go",
+      "color": "#00ADD8",
+      "size": 289224
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "size": 604858
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "size": 5253205
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "size": 7924
+    },
+    {
+      "name": "Vue",
+      "color": "#41b883",
+      "size": 68936
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "size": 46418
+    },
+    {
+      "name": "C#",
+      "color": "#7355dd",
+      "size": 2067
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 23778
+    },
+    {
+      "name": "GDScript",
+      "color": "#355570",
+      "size": 13587
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "size": 11668
+    },
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "size": 87335
+    },
+    {
+      "name": "Blade",
+      "color": "#f7523f",
+      "size": 960
+    },
+    {
+      "name": "Lua",
+      "color": "#000080",
+      "size": 314863
+    },
+    {
+      "name": "C",
+      "color": "#555555",
+      "size": 481677
+    },
+    {
+      "name": "Solidity",
+      "color": "#AA6746",
+      "size": 2177481
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "size": 9285
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "size": 48662
+    },
+    {
+      "name": "Noir",
+      "color": "#2f1f49",
+      "size": 992
+    }
+  ],
+  "series": [
+    {
+      "key": "2022-01",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-02",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-03",
+      "year": 2022,
+      "commits": 25,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-04",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-05",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-06",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-07",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-08",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-09",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-10",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-11",
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2022-12",
+      "year": 2022,
+      "commits": 6,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-01",
+      "year": 2023,
+      "commits": 1,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-02",
+      "year": 2023,
+      "commits": 1,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-03",
+      "year": 2023,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-04",
+      "year": 2023,
+      "commits": 24,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-05",
+      "year": 2023,
+      "commits": 17,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-06",
+      "year": 2023,
+      "commits": 4,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-07",
+      "year": 2023,
+      "commits": 11,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-08",
+      "year": 2023,
+      "commits": 1,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-09",
+      "year": 2023,
+      "commits": 23,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-10",
+      "year": 2023,
+      "commits": 98,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-11",
+      "year": 2023,
+      "commits": 43,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2023-12",
+      "year": 2023,
+      "commits": 36,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-01",
+      "year": 2024,
+      "commits": 7,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-02",
+      "year": 2024,
+      "commits": 13,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-03",
+      "year": 2024,
+      "commits": 14,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-04",
+      "year": 2024,
+      "commits": 13,
+      "prs": 6,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2024-05",
+      "year": 2024,
+      "commits": 43,
+      "prs": 3,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-06",
+      "year": 2024,
+      "commits": 26,
+      "prs": 1,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-07",
+      "year": 2024,
+      "commits": 35,
+      "prs": 4,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2024-08",
+      "year": 2024,
+      "commits": 79,
+      "prs": 31,
+      "issues": 2,
+      "reviews": 0
+    },
+    {
+      "key": "2024-09",
+      "year": 2024,
+      "commits": 11,
+      "prs": 1,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2024-10",
+      "year": 2024,
+      "commits": 21,
+      "prs": 8,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2024-11",
+      "year": 2024,
+      "commits": 4,
+      "prs": 0,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2024-12",
+      "year": 2024,
+      "commits": 6,
+      "prs": 1,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-01",
+      "year": 2025,
+      "commits": 2,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-02",
+      "year": 2025,
+      "commits": 11,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-03",
+      "year": 2025,
+      "commits": 22,
+      "prs": 1,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-04",
+      "year": 2025,
+      "commits": 42,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-05",
+      "year": 2025,
+      "commits": 18,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-06",
+      "year": 2025,
+      "commits": 24,
+      "prs": 0,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2025-07",
+      "year": 2025,
+      "commits": 35,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-08",
+      "year": 2025,
+      "commits": 26,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-09",
+      "year": 2025,
+      "commits": 13,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-10",
+      "year": 2025,
+      "commits": 47,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-11",
+      "year": 2025,
+      "commits": 33,
+      "prs": 1,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2025-12",
+      "year": 2025,
+      "commits": 85,
+      "prs": 21,
+      "issues": 0,
+      "reviews": 1
+    },
+    {
+      "key": "2026-01",
+      "year": 2026,
+      "commits": 49,
+      "prs": 2,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2026-02",
+      "year": 2026,
+      "commits": 111,
+      "prs": 25,
+      "issues": 0,
+      "reviews": 1
+    },
+    {
+      "key": "2026-03",
+      "year": 2026,
+      "commits": 46,
+      "prs": 7,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2026-04",
+      "year": 2026,
+      "commits": 18,
+      "prs": 1,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2026-05",
+      "year": 2026,
+      "commits": 19,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2026-06",
+      "year": 2026,
+      "commits": 86,
+      "prs": 11,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2026-07",
+      "year": 2026,
+      "commits": 34,
+      "prs": 8,
+      "issues": 4,
+      "reviews": 0
+    },
+    {
+      "key": "2026-08",
+      "year": 2026,
+      "commits": 24,
+      "prs": 4,
+      "issues": 0,
+      "reviews": 0
+    },
+    {
+      "key": "2026-09",
+      "year": 2026,
+      "commits": 82,
+      "prs": 0,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2026-10",
+      "year": 2026,
+      "commits": 44,
+      "prs": 8,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2026-11",
+      "year": 2026,
+      "commits": 6,
+      "prs": 2,
+      "issues": 1,
+      "reviews": 0
+    },
+    {
+      "key": "2026-12",
+      "year": 2026,
+      "commits": 3,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0
+    }
+  ]
+}

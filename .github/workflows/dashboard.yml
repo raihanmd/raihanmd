@@ -1,0 +1,42 @@
+name: Refresh profile dashboard
+
+on:
+  schedule:
+    - cron: "0 0 * * 1" # Mondays, 00:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Render dashboard cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DASHBOARD_TOKEN: ${{ secrets.DASHBOARD_TOKEN }}
+        run: node scripts/dashboard.mjs
+
+      - name: Commit refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config commit.gpgsign false
+          git add assets
+          if git diff --cached --quiet; then
+            echo "dashboard unchanged"
+            exit 0
+          fi
+          git commit -m "chore: refresh dashboard cards"
+          git push
