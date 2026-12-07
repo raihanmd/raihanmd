@@ -3,10 +3,10 @@
   "metrics": {
     "starredRepos": 268,
     "starsEarned": 19,
-    "contributedTo": 30,
-    "pullRequests": 146,
-    "additions": 409306,
-    "deletions": 116664,
+    "contributedTo": 31,
+    "pullRequests": 200,
+    "additions": 419049,
+    "deletions": 117676,
     "issues": 15,
     "reviews": 2
   },
@@ -23,15 +23,15 @@
     },
     {
       "year": 2026,
-      "additions": 331301,
-      "deletions": 43305
+      "additions": 341044,
+      "deletions": 44317
     }
   ],
   "languages": [
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 218185
+      "size": 2154190
     },
     {
       "name": "CSS",
@@ -66,7 +66,7 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "size": 46418
+      "size": 322697
     },
     {
       "name": "C#",
@@ -121,7 +121,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 48662
+      "size": 68390
     },
     {
       "name": "Noir",
@@ -597,7 +597,7 @@
     {
       "key": "2026-11",
       "year": 2026,
-      "commits": 6,
+      "commits": 7,
       "prs": 2,
       "issues": 1,
       "reviews": 0
@@ -605,8 +605,8 @@
     {
       "key": "2026-12",
       "year": 2026,
-      "commits": 5,
-      "prs": 0,
+      "commits": 220,
+      "prs": 54,
       "issues": 0,
       "reviews": 0
     }
