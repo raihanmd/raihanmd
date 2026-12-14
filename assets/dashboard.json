@@ -31,7 +31,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2154190
+      "size": 2181759
     },
     {
       "name": "CSS",
@@ -76,7 +76,7 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 23778
+      "size": 25831
     },
     {
       "name": "GDScript",
@@ -86,7 +86,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "size": 11668
+      "size": 12364
     },
     {
       "name": "PHP",
@@ -106,7 +106,7 @@
     {
       "name": "C",
       "color": "#555555",
-      "size": 481677
+      "size": 508937
     },
     {
       "name": "Solidity",
@@ -116,12 +116,12 @@
     {
       "name": "Makefile",
       "color": "#427819",
-      "size": 9285
+      "size": 9379
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 68390
+      "size": 165400
     },
     {
       "name": "Noir",
@@ -605,7 +605,7 @@
     {
       "key": "2026-12",
       "year": 2026,
-      "commits": 220,
+      "commits": 249,
       "prs": 54,
       "issues": 0,
       "reviews": 0
